@@ -122,7 +122,7 @@ refer to the official API documentation:
 ## **Try the Demo**
 
 Experience a free live demo at
-[**Live Demo**](https://mst2019b2.eastus.cloudapp.azure.com:8443/eviewer7-document-viewing)
+[**Live Demo**](https://eviewer.centralindia.cloudapp.azure.com/eviewer7-document-viewing)
 
 ## **License**
 
